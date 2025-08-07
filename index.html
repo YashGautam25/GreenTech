@@ -1,141 +1,87 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Fresh Basket Grocery Store</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Basket Grocery</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <!-- Header -->
     <header>
-        <h1>🛒 Fresh Basket Grocery Store</h1>
-        <p>Your one-stop shop for all grocery needs!</p>
+        <div class="logo">🥦 Fresh Basket</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#fruits">Fruits</a> |
-        <a href="#vegetables">Vegetables</a> |
-        <a href="#dairy">Dairy</a> |
-        <a href="#form">Order Now</a>
-    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to Fresh Basket Grocery Store!</h1>
+        <p>Delivering freshness to your door.</p>
+    </section>
 
-    <hr>
+    <!-- Categories Section -->
+    <section id="categories" class="section">
+        <h2>Shop by Category</h2>
+        <div class="grid">
+            <div class="card">🍎 Fruits</div>
+            <div class="card">🥕 Vegetables</div>
+            <div class="card">🥛 Dairy</div>
+            <div class="card">🍞 Bakery</div>
+            <div class="card">🍗 Meat</div>
+            <div class="card">🧼 Household</div>
+        </div>
+    </section>
 
-    <!-- Main Content -->
-    <main>
+    <!-- Products Section -->
+    <section id="products" class="section">
+        <h2>Featured Products</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Bananas (1kg)</h3>
+                <p>₹40</p>
+            </div>
+            <div class="card">
+                <h3>Broccoli (500g)</h3>
+                <p>₹60</p>
+            </div>
+            <div class="card">
+                <h3>Milk (1L)</h3>
+                <p>₹50</p>
+            </div>
+            <div class="card">
+                <h3>Bread Loaf</h3>
+                <p>₹30</p>
+            </div>
+            <div class="card">
+                <h3>Chicken Breast (500g)</h3>
+                <p>₹180</p>
+            </div>
+            <div class="card">
+                <h3>Dish Soap</h3>
+                <p>₹25</p>
+            </div>
+        </div>
+    </section>
 
-        <!-- Fruits Section -->
-        <section id="fruits">
-            <h2>🍎 Fruits</h2>
-            <ul>
-                <li>Apples - ₹120/kg</li>
-                <li>Bananas - ₹40/dozen</li>
-                <li>Oranges - ₹80/kg</li>
-            </ul>
-            <img src="https://via.placeholder.com/150?text=Fruits" alt="Fruits">
-        </section>
-
-        <!-- Vegetables Section -->
-        <section id="vegetables">
-            <h2>🥦 Vegetables</h2>
-            <ul>
-                <li>Potatoes - ₹30/kg</li>
-                <li>Tomatoes - ₹25/kg</li>
-                <li>Spinach - ₹15/bunch</li>
-            </ul>
-            <img src="https://via.placeholder.com/150?text=Vegetables" alt="Vegetables">
-        </section>
-
-        <!-- Dairy Section -->
-        <section id="dairy">
-            <h2>🧀 Dairy Products</h2>
-            <ul>
-                <li>Milk - ₹50/litre</li>
-                <li>Cheese - ₹200/500g</li>
-                <li>Curd - ₹40/500g</li>
-            </ul>
-            <img src="https://via.placeholder.com/150?text=Dairy" alt="Dairy">
-        </section>
-
-        <!-- Products Table -->
-        <section>
-            <h3>📋 Product Price Table</h3>
-            <table border="1">
-                <tr>
-                    <th>Category</th>
-                    <th>Item</th>
-                    <th>Price</th>
-                </tr>
-                <tr>
-                    <td>Fruit</td>
-                    <td>Apple</td>
-                    <td>₹120/kg</td>
-                </tr>
-                <tr>
-                    <td>Vegetable</td>
-                    <td>Potato</td>
-                    <td>₹30/kg</td>
-                </tr>
-                <tr>
-                    <td>Dairy</td>
-                    <td>Milk</td>
-                    <td>₹50/litre</td>
-                </tr>
-            </table>
-        </section>
-
-        <!-- Audio Section -->
-        <section>
-            <h3>🔊 Listen to Our Grocery Ad</h3>
-            <audio controls>
-                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
-                Your browser does not support the audio tag.
-            </audio>
-        </section>
-
-        <!-- Video Section -->
-        <section>
-            <h3>🎬 Watch Our Grocery Tour</h3>
-            <video width="320" height="240" controls>
-                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </section>
-
-        <!-- Form Section -->
-        <section id="form">
-            <h2>📝 Place Your Order</h2>
-            <form action="#" method="post">
-                <label for="name">Full Name:</label><br>
-                <input type="text" id="name" name="name"><br><br>
-
-                <label for="address">Delivery Address:</label><br>
-                <textarea id="address" name="address" rows="4" cols="30"></textarea><br><br>
-
-                <label>Select Category:</label><br>
-                <input type="checkbox" name="items" value="Fruits"> Fruits<br>
-                <input type="checkbox" name="items" value="Vegetables"> Vegetables<br>
-                <input type="checkbox" name="items" value="Dairy"> Dairy<br><br>
-
-                <label for="delivery">Delivery Time:</label><br>
-                <select id="delivery" name="delivery">
-                    <option>Morning</option>
-                    <option>Afternoon</option>
-                    <option>Evening</option>
-                </select><br><br>
-
-                <input type="submit" value="Place Order">
-            </form>
-        </section>
-
-    </main>
-
-    <hr>
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: support@freshbasket.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: 123 Grocery Lane, Mumbai, India</p>
+    </section>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Fresh Basket Grocery Store. All rights reserved.</p>
-        <p>Contact us: <a href="mailto:info@freshbasket.com">info@freshbasket.com</a></p>
+        <p>&copy; 2025 Fresh Basket Grocery. All rights reserved.</p>
     </footer>
 
 </body>
